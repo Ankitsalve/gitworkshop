@@ -1,2 +1,2 @@
 # gitworkshop
-repo for git workshop today
+repo for git workshop today only
